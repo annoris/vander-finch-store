@@ -1,10 +1,33 @@
 /**
+ * ==========================================================================
+ * Copyright (c) 2026 Annoris / Vander & Finch Clothiers. All Rights Reserved.
+ * PROPRIETARY SOFTWARE — Unauthorized copying, cloning, or commercial use
+ * without a verified Solana (SOL) license is strictly prohibited.
+ * Official Demo: https://annoris.github.io/vander-finch-store/
+ * ==========================================================================
  * VANDER & FINCH — Storefront Application Logic
  * Clean modular ES6 vanilla JavaScript — zero external runtime dependencies.
  */
 
 (() => {
   'use strict';
+
+  // Proprietary copyright notice in DevTools console
+  if (typeof console !== 'undefined' && console.log) {
+    console.log(
+      '%c © 2026 Annoris / Vander & Finch Clothiers — All Rights Reserved ',
+      'background:#1B3024;color:#FAF8F5;font-weight:700;padding:6px 10px;border:1px solid #C8A97E;border-radius:4px;'
+    );
+    console.log(
+      '%cProprietary source code. Copying or commercial use without a verified Solana (SOL) license is prohibited. See README.md for full clean source access.',
+      'color:#5E625C;font-size:12px;'
+    );
+  }
+
+  // Lightweight right-click deterrent (preserves all interactive UI & Live Demo)
+  document.addEventListener('contextmenu', (e) => {
+    e.preventDefault();
+  });
 
   const DATA = window.VANDER_FINCH_DATA;
   if (!DATA) {
