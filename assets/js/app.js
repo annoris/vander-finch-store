@@ -344,17 +344,12 @@
             </button>`
           : '';
 
-        const badgeHtml = product.isSale
-          ? '<span class="card-badge">Sale</span>'
-          : (product.isNew ? '<span class="card-badge" style="background-color:var(--color-brand-primary)">New</span>' : '');
-
         const priceHtml = product.compareAtPrice
           ? `<span class="price-compare">${formatPrice(product.compareAtPrice)}</span><span class="price-sale">${formatPrice(product.price)}</span>`
           : `<span>${formatPrice(product.price)}</span>`;
 
         return `
           <article class="product-card reveal ${delayClass}" data-product-id="${escapeHtml(product.id)}" data-slide-current="0">
-            ${badgeHtml}
             <button
               type="button"
               class="iWishAddColl${isWishlisted ? ' is-wishlisted' : ''}"
