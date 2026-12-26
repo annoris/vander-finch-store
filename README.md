@@ -35,6 +35,16 @@
 
 ---
 
+## Live Motion Preview
+
+<p align="center">
+  <a href="https://annoris.github.io/vander-finch-store/">
+    <img src="assets/vander-finch-demo.gif" alt="Vander & Finch Clothiers — Luxury Menswear Storefront Live Demo" width="100%" />
+  </a>
+</p>
+
+---
+
 ## About Vander & Finch Clothiers
 
 **Vander & Finch Clothiers** (Melbourne / Copenhagen) is a bespoke, editorial-grade e-commerce storefront crafted for luxury menswear, hand-welted Italian footwear, and rare international print publications.
