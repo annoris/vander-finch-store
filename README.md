@@ -7,10 +7,10 @@
 **Editorial-Grade Luxury E-Commerce Storefront — Contemporary Menswear, Hand-Welted Italian Footwear & Rare Publications**
 
 <p>
-  <a href="https://annoris.github.io/vander-finch-store/">
+  <a href="https://annorisfdez.github.io/vander-finch-store/">
     <img src="https://img.shields.io/badge/LIVE_DEMO-Explore_Storefront-1B3024?style=for-the-badge&logo=githubpages&logoColor=FAF8F5" alt="Live Demo" />
   </a>
-  <a href="https://github.com/annoris/vander-finch-store/stargazers">
+  <a href="https://github.com/annorisfdez/vander-finch-store/stargazers">
     <img src="https://img.shields.io/badge/STAR_THIS_REPO-Bookmark_Showcase-A65D37?style=for-the-badge&logo=github&logoColor=FAF8F5" alt="Star on GitHub" />
   </a>
 </p>
@@ -25,11 +25,11 @@
 
 <br />
 
-<a href="https://annoris.github.io/vander-finch-store/">
+<a href="https://annorisfdez.github.io/vander-finch-store/">
   <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=85" alt="Vander & Finch Clothiers Luxury Storefront Preview" width="100%" />
 </a>
 
-**[Launch Live Storefront](https://annoris.github.io/vander-finch-store/)** · **[Explore Design System](#-luxury-minimal-design-system)** · **[11 Storefront Sections](#-all-11-storefront-sections)** · **[Commercial License & Source Access](#-commercial-license--full-clean-source-access)**
+**[Launch Live Storefront](https://annorisfdez.github.io/vander-finch-store/)** · **[Explore Design System](#-luxury-minimal-design-system)** · **[11 Storefront Sections](#-all-11-storefront-sections)** · **[Commercial License & Source Access](#-commercial-license--full-clean-source-access)**
 
 </div>
 
@@ -38,7 +38,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/vander-finch-store/">
+  <a href="https://annorisfdez.github.io/vander-finch-store/">
     <img src="assets/vander-finch-demo.gif" alt="Vander & Finch Clothiers — Luxury Menswear Storefront Live Demo" width="100%" />
   </a>
 </p>
@@ -113,7 +113,7 @@ Built from the ground up with **pure HTML5, modular CSS3, and Vanilla ES6 JavaSc
 
 ## Commercial License & Full Clean Source Access
 
-Explore the full interactive storefront right now via the official **[Live Demo](https://annoris.github.io/vander-finch-store/)**.
+Explore the full interactive storefront right now via the official **[Live Demo](https://annorisfdez.github.io/vander-finch-store/)**.
 
 > **Proprietary License Notice:** Copyright © 2026 Annoris / Vander & Finch Clothiers. **All Rights Reserved.** Copying, cloning, redistributing, or using this codebase for personal or commercial projects without a verified license is strictly prohibited. See [LICENSE](LICENSE) for full terms.
 
@@ -126,5 +126,5 @@ Open a **GitHub Issue** or reach out via direct contact with your GitHub usernam
 ---
 
 <div align="center">
-  <sub>© 2026 Annoris / Vander & Finch Clothiers — All Rights Reserved. Explore the <a href="https://annoris.github.io/vander-finch-store/">Live Demo</a>.</sub>
+  <sub>© 2026 Annoris / Vander & Finch Clothiers — All Rights Reserved. Explore the <a href="https://annorisfdez.github.io/vander-finch-store/">Live Demo</a>.</sub>
 </div>
