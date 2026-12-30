@@ -80,7 +80,7 @@ The entire source code—all 11 sections, DESIGN_SPEC.md, product catalog, and V
 
 Use it for your own brand, client work, or portfolio.
 
-If it saves you a few hours, a ⭐ on GitHub means a lot (optional Solana tip link is also in the README):
+If it saves you a few hours, a ⭐ on GitHub means a lot:
 https://github.com/annoris/vander-finch-store
 ```
 

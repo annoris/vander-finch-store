@@ -2,7 +2,7 @@
  * ==========================================================================
  * Copyright (c) 2026 Annoris / Vander & Finch Clothiers. All Rights Reserved.
  * PROPRIETARY SOFTWARE — Unauthorized copying, cloning, or commercial use
- * without a verified Solana (SOL) license is strictly prohibited.
+ * without a commercial license is strictly prohibited.
  * Official Demo: https://annoris.github.io/vander-finch-store/
  * ==========================================================================
  * VANDER & FINCH — Storefront Application Logic
@@ -19,7 +19,7 @@
       'background:#1B3024;color:#FAF8F5;font-weight:700;padding:6px 10px;border:1px solid #C8A97E;border-radius:4px;'
     );
     console.log(
-      '%cProprietary source code. Copying or commercial use without a verified Solana (SOL) license is prohibited. See README.md for full clean source access.',
+      '%cProprietary source code. Copying or commercial use without a commercial license is prohibited. See README.md for full clean source access.',
       'color:#5E625C;font-size:12px;'
     );
   }
